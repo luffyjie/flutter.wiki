@@ -1,6 +1,6 @@
 # Thanks Google, Thanks Flutter!
 
-## # Ever I was an iOS developer, Nowadays I become a Flutter developer. 
+## Ever I was an iOS developer, Nowadays I become a Flutter developer. 
 
 ### Flutter save our time, So Flutter save our life!
 
