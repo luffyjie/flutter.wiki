@@ -12,6 +12,7 @@ This project is how I try to study Flutter AutoLayout create pages.
 
 Than we can make any page UI as we want!
 
+记录学习flutter界面布局以及常用的控件使用，包含了支持多国际化语言，换肤模式，以及官方Gallery项目中的例子。
 
 ***
 
